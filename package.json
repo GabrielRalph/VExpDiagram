@@ -1,0 +1,50 @@
+{
+	"name": "vexp-diagram",
+  	"publisher": "GabrielLTRalph",
+	"displayName": "vexp-diagram",
+	"description": "vexp svg visualiser",
+	"version": "0.0.1",
+	"engines": {
+		"vscode": "^1.79.2"
+	},
+	"categories": [
+		"Other"
+	],
+	"activationEvents": [
+		"*"
+	],
+	"main": "./extension.js",
+	"contributes": {
+		"icons": {
+			"vexp-icon": {
+				"description": "vexp-icon",
+				"default": {
+					"fontPath": "icons/fonts/icomoon.woff",
+					"fontCharacter": "\\e900"
+				}
+			}
+		}
+	},
+	"scripts": {
+		"lint": "eslint .",
+		"pretest": "npm run lint",
+		"test": "vscode-test"
+	},
+
+	"devDependencies": {
+		"@types/vscode": "^1.79.2",
+		"@types/mocha": "^10.0.6",
+		"@types/node": "18.x",
+		"eslint": "^8.56.0",
+		"typescript": "^5.3.3",
+		"@vscode/test-cli": "^0.0.4",
+		"@vscode/test-electron": "^2.3.9"
+	},
+	
+	"resources": [
+		"media/**"
+	],
+	"__metadata": {
+		"size": 851213382
+	}
+}
