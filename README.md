@@ -135,6 +135,7 @@ rectangle frame = (0, 5cm), (8cm, 5cm), (5mm, 5mm)
 | `rotate(v, angle)` | `v` rotated by `angle` |
 | `angleBetween(a, b)` | Angle between `a` and `b` |
 | `dist(a, b)` | Distance between points `a` and `b` |
+| `lurp(a, b, t)` | Linear interpolation from `a` (at `t = 0`) to `b` (at `t = 1`): `a * (1 - t) + b * t`. A vector `t` interpolates x and y separately |
 | `reflectx(p, c)` | `p` mirrored left to right about `c` |
 | `reflecty(p, c)` | `p` mirrored top to bottom about `c` |
 | `roundcm(v)` | `v` rounded to the nearest whole centimetre |

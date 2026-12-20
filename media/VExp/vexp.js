@@ -164,6 +164,20 @@ const FUNCTIONS = {
     return p1.sub(p2).mul(new Vector(1, -1)).add(p2);
   },
 
+  // linear interpolation: t = 0 gives a, t = 1 gives b
+  // t is applied per component, so a vector t interpolates x and y separately
+  "lurp": (text, data) => {
+    let split = parse_expression(text);
+    split = split_expressions(split);
+    if (split.length != 3) {
+      throw new ExpError("function", "lurp takes 3 arguments: lurp(a, b, t)");
+    }
+    let a = solve_expression(split[0], data);
+    let b = solve_expression(split[1], data);
+    let t = solve_expression(split[2], data);
+    return a.mul(new Vector(1, 1).sub(t)).add(b.mul(t));
+  },
+
   "dir": (a, data) => {
     let v = solveVector(a, data);
     return new Vector(cos(v.x), sin(v.x))
